@@ -212,5 +212,4 @@ Il logout lato browser richiede che il browser dell’utente venga **rediretto**
 
 La URL da utilizzare è la seguente:
 
-```https://cohesion2.regione.marche.it/SPManager/Logout.aspx
-```
+`https://cohesion2.regione.marche.it/SPManager/Logout.aspx`
